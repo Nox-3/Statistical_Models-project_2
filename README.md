@@ -1,243 +1,243 @@
-# Projeto 2 - Regressão Linear e Logística
+# Project 2 - Linear and Logistic Regression
 
-## 📋 Descrição do Projeto
+## 📋 Project Description
 
-Este projeto realiza análises de regressão linear múltipla e regressão logística em três contextos diferentes: análise do impacto de propaganda nas vendas, previsão de preços de automóveis e previsão de compra de SUVs.
+This project performs multiple linear regression and logistic regression analyses in three different contexts: advertising impact analysis on sales, car price prediction, and SUV purchase prediction.
 
-## 🎯 Objetivos
+## 🎯 Objectives
 
-### Exercício 1: Análise de Propaganda e Vendas
-Analisar o impacto de diferentes tipos de propaganda (TV, Rádio e Jornal) nas vendas.
+### Exercise 1: Advertising and Sales Analysis
+To analyze the impact of different types of advertising (TV, Radio, and Newspaper) on sales.
 
-### Exercício 2: Previsão de Preços de Automóveis
-Desenvolver modelos de regressão para prever preços de carros usados, comparando diferentes estratégias de seleção de variáveis.
+### Exercise 2: Car Price Prediction
+To develop regression models to predict used car prices, comparing different variable selection strategies.
 
-### Exercício 3: Previsão de Compra de SUV
-Determinar a probabilidade de um usuário comprar uma SUV com base em idade e salário, utilizando regressão logística.
+### Exercise 3: SUV Purchase Prediction
+To determine the probability of a user buying an SUV based on age and salary, using logistic regression.
 
 ## 📊 Datasets
 
-### Dataset 1: Propaganda
-- **TV**: Investimento em propaganda na TV
-- **Radio**: Investimento em propaganda no rádio
-- **Jornal**: Investimento em propaganda em jornais
-- **Vendas**: Vendas resultantes (variável alvo)
+### Dataset 1: Advertising
+- **TV**: Investment in TV advertising
+- **Radio**: Investment in radio advertising
+- **Newspaper**: Investment in newspaper advertising
+- **Sales**: Resulting sales (target variable)
 
-### Dataset 2: Preços de Carros
-- **on road old**: Preço original do veículo
-- **on road now**: Preço atual de mercado
-- **years**: Idade do veículo em anos
-- **km**: Quilometragem rodada
-- **rating**: Avaliação do veículo
-- **condition**: Condição do veículo (1-10)
-- **economy**: Economia de combustível
-- **top speed**: Velocidade máxima
-- **hp**: Potência (cavalos)
-- **torque**: Torque do motor
-- **current price**: Preço atual (variável alvo)
+### Dataset 2: Car Prices
+- **on road old**: Original vehicle price
+- **on road now**: Current market price
+- **years**: Vehicle age in years
+- **km**: Mileage driven
+- **rating**: Vehicle rating
+- **condition**: Vehicle condition (1-10)
+- **economy**: Fuel economy
+- **top speed**: Maximum speed
+- **hp**: Horsepower
+- **torque**: Engine torque
+- **current price**: Current price (target variable)
 
-### Dataset 3: Compra de SUV
-- **User ID**: Identificador do usuário
-- **Gender**: Gênero do usuário
-- **Age**: Idade do usuário
-- **EstimatedSalary**: Salário estimado
-- **Purchased**: Se comprou SUV (0/1) - variável alvo
+### Dataset 3: SUV Purchase
+- **User ID**: User identifier
+- **Gender**: User gender
+- **Age**: User age
+- **EstimatedSalary**: Estimated salary
+- **Purchased**: Whether purchased SUV (0/1) - target variable
 
-## 🔧 Tecnologias Utilizadas
+## 🔧 Technologies Used
 
 - **Python 3.x**
-- **Pandas**: Manipulação e análise de dados
-- **NumPy**: Computação numérica
-- **Matplotlib & Seaborn**: Visualização de dados
-- **Scikit-learn**: Modelagem de machine learning
-- **Statsmodels**: Análise estatística e regressão
-- **SciPy**: Testes estatísticos
+- **Pandas**: Data manipulation and analysis
+- **NumPy**: Numeric computing
+- **Matplotlib & Seaborn**: Data visualization
+- **Scikit-learn**: Machine learning modeling
+- **Statsmodels**: Statistical analysis and regression
+- **SciPy**: Statistical tests
 
-## 📁 Estrutura do Projeto
+## 📁 Project Structure
 
 ```
-Modelos_estatisticos - projeto_2/
+Statistical_Models - project_2/
 │
 ├── datasets/
-│   ├── propaganda (2).csv         # Dataset de propaganda
-│   ├── preco_carro.csv            # Dataset de preços de carros
-│   └── SUV_Network_Ads.csv        # Dataset de compra de SUV
+│   ├── propaganda (2).csv         # Advertising dataset
+│   ├── preco_carro.csv            # Car prices dataset
+│   └── SUV_Network_Ads.csv        # SUV purchase dataset
 │
-├── Mod_estatisticos.ipynb         # Notebook principal
+├── Stat_Models.ipynb         # Main notebook
 │
-└── README.md                      # Este arquivo
+└── README.md                      # This file
 ```
 
-## 🚀 Como Executar
+## 🚀 How to Run
 
-### Pré-requisitos
+### Prerequisites
 
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn statsmodels scipy jupyter
 ```
 
-### Executando o Notebook
+### Running the Notebook
 
-1. Clone o repositório ou baixe os arquivos
-2. Certifique-se de que os arquivos CSV estão na pasta `datasets/`
-3. Abra o Jupyter Notebook:
+1. Clone the repository or download the files
+2. Ensure CSV files are in the `datasets/` folder
+3. Open Jupyter Notebook:
    ```bash
-   jupyter notebook Mod_estatisticos.ipynb
+   jupyter notebook Stat_Models.ipynb
    ```
-4. Execute as células sequencialmente
+4. Execute the cells sequentially
 
-## 📈 Metodologia
+## 📈 Methodology
 
-### Exercício 1: Análise de Propaganda
+### Exercise 1: Advertising Analysis
 
-#### Análise Descritiva
-- Estatísticas descritivas das variáveis
-- Distribuição dos investimentos
+#### Descriptive Analysis
+- Descriptive statistics of variables
+- Distribution of investments
 
-#### Análise de Correlação
-- Matriz de correlação e covariância
-- Mapa de calor das correlações
+#### Correlation Analysis
+- Correlation and covariance matrix
+- Correlation heatmap
 
-#### Modelo de Regressão Múltipla
-- Variáveis: TV, Rádio, Jornal → Vendas
-- Análise de coeficientes e significância
+#### Multiple Regression Model
+- Variables: TV, Radio, Newspaper → Sales
+- Coefficient and significance analysis
 
-#### Validação
-- Análise de resíduos
-- Verificação de multicolinearidade (VIF)
+#### Validation
+- Residual analysis
+- Multicollinearity verification (VIF)
 
-### Exercício 2: Previsão de Preços de Carros
+### Exercise 2: Car Price Prediction
 
-#### Análise Exploratória
-- Estatísticas descritivas
-- Análise de correlações
+#### Exploratory Analysis
+- Descriptive statistics
+- Correlation analysis
 
-#### Modelagem Comparativa
-- **Modelo 1**: Todas as variáveis (10 features)
-- **Modelo 2**: Top 3 variáveis mais correlacionadas
-- **Modelo 3**: Top 5 variáveis mais correlacionadas
+#### Comparative Modeling
+- **Model 1**: All variables (10 features)
+- **Model 2**: Top 3 most correlated variables
+- **Model 3**: Top 5 most correlated variables
 
-#### Avaliação
-- Comparação de R², R² ajustado, AIC e BIC
-- Análise de resíduos
-- Verificação de multicolinearidade
-- Detecção de outliers
+#### Evaluation
+- Comparison of R², adjusted R², AIC and BIC
+- Residual analysis
+- Multicollinearity verification
+- Outlier detection
 
-### Exercício 3: Previsão de Compra de SUV
+### Exercise 3: SUV Purchase Prediction
 
-#### Análise Descritiva
-- Distribuição de compras
-- Distribuição de idade e salário
-- Pairplot para visualizar relações
+#### Descriptive Analysis
+- Purchase distribution
+- Age and salary distribution
+- Pairplot to visualize relationships
 
-#### Regressão Logística
-- Variáveis independentes: Age, EstimatedSalary
-- Variável dependente: Purchased (0/1)
-- Divisão: 70% treino / 30% teste
+#### Logistic Regression
+- Independent variables: Age, EstimatedSalary
+- Dependent variable: Purchased (0/1)
+- Split: 70% train / 30% test
 
-#### Validação
-- Matriz de confusão
-- Relatório de classificação (precision, recall, f1-score)
-- Curva ROC e AUC
-- Interpretação de Odds Ratio
+#### Validation
+- Confusion matrix
+- Classification report (precision, recall, f1-score)
+- ROC curve and AUC
+- Odds Ratio interpretation
 
-## 📊 Resultados
+## 📊 Results
 
-### Exercício 1: Propaganda e Vendas
+### Exercise 1: Advertising and Sales
 
-**Correlações com Vendas:**
-- TV: 0.78 (forte)
-- Rádio: 0.58 (moderada)
-- Jornal: 0.23 (fraca)
+**Correlations with Sales:**
+- TV: 0.78 (strong)
+- Radio: 0.58 (moderate)
+- Newspaper: 0.23 (weak)
 
-**Modelo de Regressão:**
-- **R²**: 0.897 (89.7% da variância explicada)
-- **Coeficientes significativos**: TV (p < 0.001) e Rádio (p < 0.001)
-- **Coeficiente não significativo**: Jornal (p = 0.860)
+**Regression Model:**
+- **R²**: 0.897 (89.7% of variance explained)
+- **Significant coefficients**: TV (p < 0.001) and Radio (p < 0.001)
+- **Non-significant coefficient**: Newspaper (p = 0.860)
 
-**Interpretação:**
-- TV tem o maior impacto nas vendas
-- Rádio contribui significativamente
-- Jornal não apresenta efeito estatisticamente significativo
+**Interpretation:**
+- TV has the greatest impact on sales
+- Radio contributes significantly
+- Newspaper shows no statistically significant effect
 
-### Exercício 2: Preços de Carros
+### Exercise 2: Car Prices
 
-**Variáveis Mais Correlacionadas:**
-1. km: -0.936 (negativa forte)
+**Most Correlated Variables:**
+1. km: -0.936 (strong negative)
 2. on road now: 0.283
 3. on road old: 0.233
 
-**Comparação dos Modelos:**
+**Model Comparison:**
 
-| Modelo | R² | R² Ajustado | AIC | BIC |
+| Model | R² | Adjusted R² | AIC | BIC |
 |--------|-----|-------------|-----|-----|
-| **Todas as variáveis** | **0.995** | **0.995** | **20,999** | **21,053** |
-| Top 3 variáveis | 0.143 | 0.141 | 26,180 | 26,199 |
-| Top 5 variáveis | 0.147 | 0.143 | 26,179 | 26,208 |
+| **All variables** | **0.995** | **0.995** | **20,999** | **21,053** |
+| Top 3 variables | 0.143 | 0.141 | 26,180 | 26,199 |
+| Top 5 variables | 0.147 | 0.143 | 26,179 | 26,208 |
 
-**Melhor Modelo:** Todas as variáveis
-- Explica 99.5% da variância nos preços
-- Quilometragem é o preditor mais importante
+**Best Model:** All variables
+- Explains 99.5% of price variance
+- Mileage is the most important predictor
 
-### Exercício 3: Compra de SUV
+### Exercise 3: SUV Purchase
 
-**Modelo de Regressão Logística:**
+**Logistic Regression Model:**
 - **Pseudo R²**: 0.4196
-- **Coeficientes significativos**: Age e EstimatedSalary (ambos p < 0.001)
+- **Significant coefficients**: Age and EstimatedSalary (both p < 0.001)
 
-**Desempenho no Teste:**
-- **Acurácia**: 85%
-- **Precision (classe 1)**: 94%
-- **Recall (classe 1)**: 66%
-- **F1-Score (classe 1)**: 78%
+**Test Performance:**
+- **Accuracy**: 85%
+- **Precision (class 1)**: 94%
+- **Recall (class 1)**: 66%
+- **F1-Score (class 1)**: 78%
 - **AUC-ROC**: ~0.92
 
-**Matriz de Confusão:**
+**Confusion Matrix:**
 ```
 [[71  2]
  [16 31]]
 ```
 
-**Interpretação dos Odds Ratio:**
-- Para cada ano adicional de idade, a chance de comprar uma SUV aumenta em **21.86%**
-- Para cada R$ 1.000 adicionais no salário, a chance de comprar uma SUV aumenta em **3.31%**
+**Odds Ratio Interpretation:**
+- For each additional year of age, the chance of buying an SUV increases by **21.86%**
+- For each additional R$ 1,000 in salary, the chance of buying an SUV increases by **3.31%**
 
-## 🔍 Principais Descobertas
+## 🔍 Main Findings
 
-### Propaganda
-1. TV é o canal mais efetivo para vendas
-2. Rádio complementa bem a estratégia
-3. Jornal não demonstra impacto significativo
-4. Modelo robusto com R² de 89.7%
+### Advertising
+1. TV is the most effective channel for sales
+2. Radio complements the TV strategy well
+3. Newspaper does not demonstrate significant impact
+4. Robust model with R² of 89.7%
 
-### Preços de Carros
-1. Quilometragem é o fator mais importante (correlação -0.94)
-2. Modelo completo supera modelos simplificados
-3. Não foram detectados outliers significativos
-4. Multicolinearidade presente em modelos simplificados
+### Car Prices
+1. Mileage is the most important factor (correlation -0.94)
+2. Complete model outperforms simplified models
+3. No significant outliers detected
+4. Multicollinearity present in simplified models
 
-### Compra de SUV
-1. Idade e salário são preditores significativos
-2. Modelo com boa capacidade discriminativa (AUC ~0.92)
-3. Alta precisão para prever compradores (94%)
-4. Recall moderado indica alguns compradores não identificados
-5. Idade tem maior impacto que salário na decisão de compra
+### SUV Purchase
+1. Age and salary are significant predictors
+2. Model with good discriminative capability (AUC ~0.92)
+3. High precision for predicting buyers (94%)
+4. Moderate recall indicates some buyers not identified
+5. Age has greater impact than salary in purchase decision
 
-## 📝 Observações
+## 📝 Notes
 
-- **Regressão Linear**: Pressupostos verificados através de análise de resíduos
-- **Regressão Logística**: Modelo adequado para classificação binária
-- Todas as análises incluem testes de significância estatística
-- Visualizações auxiliam na interpretação dos resultados
+- **Linear Regression**: Assumptions verified through residual analysis
+- **Logistic Regression**: Model suitable for binary classification
+- All analyses include statistical significance tests
+- Visualizations assist in result interpretation
 
-## 👨‍💻 Autor
+## 👨‍💻 Author
 
-Projeto desenvolvido por Lucas para fins de estudo e aprendizado.
+Project developed by Lucas for study and learning purposes.
 
-## 📄 Licença
+## 📄 License
 
-Este projeto é de código aberto e está disponível para fins educacionais.
+This project is open source and available for educational purposes.
 
 ---
 
-**Nota**: Este projeto demonstra técnicas de regressão linear múltipla e regressão logística aplicadas a problemas reais de negócios e marketing.
+**Note**: This project demonstrates multiple linear regression and logistic regression techniques applied to real business and marketing problems.
